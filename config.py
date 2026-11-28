@@ -3,8 +3,8 @@ import os
 
 # --- Telegram (get these from @BotFather and the getUpdates page) ---
 # Either paste them here or set them as Windows environment variables.
-TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "9113374933:AAHLodAaThoemfypLXzP8kRKq9oG2SI1Dwc")
-TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "1245298763")
+TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "TELEGRAM_BOT_TOKEN")
+TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "TELEGRAM_CHAT_ID")
 
 # --- Data ---
 HISTORY_PERIOD = "2y"       # daily history per stock (the model needs a lot)
